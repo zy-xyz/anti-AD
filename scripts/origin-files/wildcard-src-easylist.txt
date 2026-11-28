@@ -269,6 +269,7 @@
 ||events*.cre.ma^
 ||events-*.op.hicloud.com^
 ||events-api*.outfit7.com^
+||events.*.oci.oraclecloud.com^
 ||exe*.spankbang.com^$xmlhttprequest
 ||exe*.spankbang.party^$xmlhttprequest
 ||f-log-*.grammarly.io^
@@ -305,7 +306,6 @@
 ||hba*.hepsiburada.com^
 ||hbbtv.*.de^
 ||hh*.huojiabeijing.org^$document
-||hhba0*kdh.com^
 ||hhba0*kdh.com^$script,3p,xhr
 ||hhba0*kdh.com^$script,third-party,xmlhttprequest
 ||hn-ping*.hashnode.com^
@@ -365,6 +365,7 @@
 ||log-va*.capcutapi.com^
 ||log.*.hunantv.com^
 ||logger-*.dailymotion.com^
+||logging.*.oci.oraclecloud.com^
 ||logreport-global-dual.cool*cloud.com^
 ||logs*.smithsonian.museum^
 ||logs*.smithsonian.museum^$third-party
@@ -536,6 +537,8 @@
 ||tag-v*.kuzen.io^
 ||tblog-*.kgslb.com^
 ||telemetry*.transcend.io^
+||telemetry.*.oci.oraclecloud.com^
+||telemetry.*.oraclecloud.com^
 ||telemetry.*.pvp.net^
 ||teleriumads-*.netdna-ssl.com^
 ||teleriumads-*.netdna-ssl.com^$third-party
@@ -607,13 +610,11 @@
 ||www.tjjd*.live^$third-party
 ||www.tjjd*.xyz^$third-party
 ||www.xxmh*.com^
-||xdyn0*jy.com^
 ||xdyn0*jy.com^$script,3p,xhr
 ||xdyn0*jy.com^$script,third-party,xmlhttprequest
 ||xlog*-*.tiktokv.com^
 ||xn--wxtr9fwyxk9c.*^
 ||xn--xhq9mt12cf5v.*^
-||xscp0*xq.com^
 ||xscp0*xq.com^$script,3p,xhr
 ||xscp0*xq.com^$script,third-party,xmlhttprequest
 ||xxsmtz*.com^
