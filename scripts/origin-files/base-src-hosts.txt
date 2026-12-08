@@ -79,6 +79,7 @@
 127.0.0.1 1495039.com
 127.0.0.1 14gtest.bj2cu.u3.ucweb.com
 127.0.0.1 15.taboola.com
+127.0.0.1 150.co.il
 127.0.0.1 15gtest.bj2cu.u3.ucweb.com
 127.0.0.1 163.wrating.com
 127.0.0.1 168.it168.com
@@ -93,6 +94,7 @@
 127.0.0.1 17un.com
 127.0.0.1 181ue.com
 127.0.0.1 18gtest.bj2cu.u3.ucweb.com
+127.0.0.1 195.178.110.200.sslip.io
 127.0.0.1 19gtest.bj2cu.u3.ucweb.com
 127.0.0.1 1e2hyl3b.wq42211.com
 127.0.0.1 1eusy6.boxoffice.adventuretix.com
@@ -147,10 +149,10 @@
 127.0.0.1 20200429.logic.cpm.cm.kankan.com
 127.0.0.1 20200430.logic.cpm.cm.kankan.com
 127.0.0.1 20200431.logic.cpm.cm.kankan.com
+127.0.0.1 2026eww.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 206ads.com
 127.0.0.1 20gtest.bj2cu.u3.ucweb.com
 127.0.0.1 21.huanqiu.com
-127.0.0.1 217sosaiem.pages.dev
 127.0.0.1 21gtest.bj2cu.u3.ucweb.com
 127.0.0.1 22gtest.bj2cu.u3.ucweb.com
 127.0.0.1 22lp1.784bcct.life
@@ -725,7 +727,6 @@
 127.0.0.1 ace-adserver.com
 127.0.0.1 ace-tag.advertising.com
 127.0.0.1 aceadsys.net
-127.0.0.1 aceovercomers.screenconnect.com
 127.0.0.1 acjs.aliyun.com
 127.0.0.1 aclickads.com
 127.0.0.1 acms.saleseos.com
@@ -753,7 +754,6 @@
 127.0.0.1 activate.encinitasadvocate.com
 127.0.0.1 activate.tribpubads.com
 127.0.0.1 activate.troncads.com
-127.0.0.1 activation-full.sbs
 127.0.0.1 activation.cloud.techsmith.com
 127.0.0.1 activation.cyberlink.com
 127.0.0.1 activation.easeus.com
@@ -4464,7 +4464,6 @@
 127.0.0.1 adscendmedia.com
 127.0.0.1 adscendopartners.com
 127.0.0.1 adscfg.togothermany.cn
-127.0.0.1 adscheckvetoke.com
 127.0.0.1 adschill.com
 127.0.0.1 adscholar.com
 127.0.0.1 adschoom.com
@@ -6097,6 +6096,7 @@
 127.0.0.1 airpush.com
 127.0.0.1 aiseet.aa.atianqi.com
 127.0.0.1 aishowbger.com
+127.0.0.1 aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 ait025.analysys.cn
 127.0.0.1 ait240.analysys.cn
 127.0.0.1 aizhantj.com
@@ -7680,6 +7680,7 @@
 127.0.0.1 asd.sincetrade.com
 127.0.0.1 asd.yhzbjz.com
 127.0.0.1 asd.zuhaowan8.com
+127.0.0.1 asd123456-1511914515.cos.ap-shanghai.myqcloud.com
 127.0.0.1 asdfadsfq.fit
 127.0.0.1 asdkfjskl.guiliangtechnology.com
 127.0.0.1 aseads.com
@@ -7788,6 +7789,7 @@
 127.0.0.1 auction.unityads.unity3d.com
 127.0.0.1 auctionads.com
 127.0.0.1 auctionads.net
+127.0.0.1 audicontadores.com
 127.0.0.1 audid-api.taobao.com
 127.0.0.1 audio.ad
 127.0.0.1 audit.aaa.mgtv.com
@@ -7824,7 +7826,6 @@
 127.0.0.1 awempire.com
 127.0.0.1 aws-api.sail-personalize.com
 127.0.0.1 aws-update.net
-127.0.0.1 aws-v2-cdn.token.im
 127.0.0.1 aws.dsp.madserving.com
 127.0.0.1 ax.120ask.com
 127.0.0.1 ax.ggfeng.com
@@ -7951,6 +7952,7 @@
 127.0.0.1 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
 127.0.0.1 balkarsoftware.cubistech.com
 127.0.0.1 ball88.mobi
+127.0.0.1 balladquartz.com
 127.0.0.1 bam.nr-data.net
 127.0.0.1 bamautzky.de
 127.0.0.1 ban3ers.ero-advertising.com
@@ -8221,7 +8223,7 @@
 127.0.0.1 beacons.gcp.gvt2.com
 127.0.0.1 bead-ad.com
 127.0.0.1 beads.sx.atl.publicus.com
-127.0.0.1 beak.in
+127.0.0.1 beadvisors.ma
 127.0.0.1 beap-bc.yahoo.com
 127.0.0.1 beap.adss.yahoo.com
 127.0.0.1 beap.adx.yahoo.com
@@ -8479,6 +8481,7 @@
 127.0.0.1 boomads.com
 127.0.0.1 boomads01.wt-eu02.net
 127.0.0.1 boombit-api.exponea.com
+127.0.0.1 boost-19.com
 127.0.0.1 boostads.net
 127.0.0.1 boostingads.com
 127.0.0.1 bootpreload.uve.weibo.com
@@ -8786,6 +8789,7 @@
 127.0.0.1 c.th.msn.com
 127.0.0.1 c.tobidad.cn
 127.0.0.1 c.tr.msn.com
+127.0.0.1 c.tvbox2.org
 127.0.0.1 c.tw.msn.com
 127.0.0.1 c.uaa.iqiyi.com
 127.0.0.1 c.uk.msn.com
@@ -9368,6 +9372,7 @@
 127.0.0.1 cf-ad.ad-stir.com
 127.0.0.1 cf-ads.pinger.com
 127.0.0.1 cf-cdn.adventori.com
+127.0.0.1 cf-webapi.cfd
 127.0.0.1 cf.37cs.com
 127.0.0.1 cf.ads.kontextua.com
 127.0.0.1 cf.adsfactor.net
@@ -9422,6 +9427,7 @@
 127.0.0.1 chat-server.maverickpreviews.com
 127.0.0.1 chat.ero-advertising.com
 127.0.0.1 chavoads.com
+127.0.0.1 cheatscan.club
 127.0.0.1 check-activity.com.ru
 127.0.0.1 check-konto.vercel.app
 127.0.0.1 check-poczta.vercel.app
@@ -9460,7 +9466,6 @@
 127.0.0.1 chosentalladvanced.com
 127.0.0.1 christianbusinessadvertising.com
 127.0.0.1 christiepointadvocates.com
-127.0.0.1 chromesex64.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 chskcg.wolventhreads.com
 127.0.0.1 chuantu.biz
 127.0.0.1 chuguadventures.co.tz
@@ -9517,7 +9522,6 @@
 127.0.0.1 cl5.webterren.com
 127.0.0.1 cladsneezesugar.com
 127.0.0.1 clair.iad-03.braze.com
-127.0.0.1 class1004.dothome.co.kr
 127.0.0.1 claude-ads.ai
 127.0.0.1 claude-advertisers.ai
 127.0.0.1 clausing-advies.nl
@@ -9747,7 +9751,6 @@
 127.0.0.1 cloudcdn.dopa.com.cn
 127.0.0.1 cloudcdn.yousee.com
 127.0.0.1 cloudconf.fengkongcloud.com
-127.0.0.1 cloudfare.agency
 127.0.0.1 cloudfront.mclick.mobi
 127.0.0.1 cloudmobi.net
 127.0.0.1 cloudpush.iqiyi.com
@@ -9829,6 +9832,7 @@
 127.0.0.1 cn.lakdc.top
 127.0.0.1 cn.pub.vpon.com
 127.0.0.1 cn.ultraiso.net
+127.0.0.1 cn.unionlever.com
 127.0.0.1 cn1-bid.adsrvr.cn
 127.0.0.1 cn2-bid.adsrvr.cn
 127.0.0.1 cn2.adserver.yahoo.com
@@ -9920,6 +9924,8 @@
 127.0.0.1 conf.xiniuz.com
 127.0.0.1 config-junion.jpush.cn
 127.0.0.1 config-ltvp.inmobi.com
+127.0.0.1 config-set.online
+127.0.0.1 config-test.online
 127.0.0.1 config.ad-brix.com
 127.0.0.1 config.ad-snaptube.app
 127.0.0.1 config.ads.vungle.com
@@ -10135,6 +10141,7 @@
 127.0.0.1 cpm.wxadserve.xyz
 127.0.0.1 cpmadvisors.com
 127.0.0.1 cpmchina.co
+127.0.0.1 cpofficial.com
 127.0.0.1 cpro.baidu.cn
 127.0.0.1 cpro.baidu.com
 127.0.0.1 cpro.baidustatic.com
@@ -10258,6 +10265,7 @@
 127.0.0.1 cuisineenvoyadvertise.com
 127.0.0.1 cupid.iqiyi.com
 127.0.0.1 cupid.qiyi.com
+127.0.0.1 curiumreborn.phantomstealer.st
 127.0.0.1 cursa.iad-03.braze.com
 127.0.0.1 cursecrookadvantage.com
 127.0.0.1 curvatureinadvanced.com
@@ -10530,7 +10538,6 @@
 127.0.0.1 datadsk.com
 127.0.0.1 dataf.ads.oppomobile.com
 127.0.0.1 datas.connectingthreads.com
-127.0.0.1 datatimes.centralus.cloudapp.azure.com
 127.0.0.1 datax.baidu.com
 127.0.0.1 date.ero-advertising.com
 127.0.0.1 datedeskads.com
@@ -10659,6 +10666,7 @@
 127.0.0.1 delivery06.ad4game.com
 127.0.0.1 delog.nestads.com
 127.0.0.1 delp-heizungsbau.de
+127.0.0.1 delta-canvas.com
 127.0.0.1 deltabehavioralhealth.org
 127.0.0.1 deltaoutline8.com
 127.0.0.1 demo.adsame.com
@@ -10859,6 +10867,7 @@
 127.0.0.1 dmg.digitaltarget.ru
 127.0.0.1 dmkt.point-ad-game.com
 127.0.0.1 dmm.aizhan.com
+127.0.0.1 dmoneii.com
 127.0.0.1 dmp.adpush.cn
 127.0.0.1 dmp.adviad.com
 127.0.0.1 dmp.kejet.net
@@ -10917,7 +10926,6 @@
 127.0.0.1 donaraaiadvertencia.live
 127.0.0.1 dongyu.us
 127.0.0.1 donkeytourscroatia.com
-127.0.0.1 donutsmpclient.net
 127.0.0.1 dotcounter.douyutv.com
 127.0.0.1 dotmore.com.tw
 127.0.0.1 doubleadserve.com
@@ -10942,6 +10950,7 @@
 127.0.0.1 down.fwqlt.com
 127.0.0.1 down.laomaotao.net
 127.0.0.1 down.pcclear.com
+127.0.0.1 down.qqfarmer.com.cn
 127.0.0.1 down.ruanmei.com
 127.0.0.1 down.us2.mclick.mobi
 127.0.0.1 down.winads.cn
@@ -10963,6 +10972,7 @@
 127.0.0.1 download-cn-kaiyunsport.com
 127.0.0.1 download-desktop.wixstudio.com
 127.0.0.1 download-fast.net
+127.0.0.1 download-files.wixmp.com
 127.0.0.1 download-free-ebooks.in
 127.0.0.1 download-free-hack.com
 127.0.0.1 download-game-hack.com
@@ -10978,6 +10988,7 @@
 127.0.0.1 download-ledgerlive.us
 127.0.0.1 download-ledgu.wixstudio.com
 127.0.0.1 download-minecraft.ru
+127.0.0.1 download-online.top
 127.0.0.1 download-shares.com
 127.0.0.1 download-staging.planify.io
 127.0.0.1 download-stats.mozilla.org
@@ -11206,7 +11217,6 @@
 127.0.0.1 dwtrack.qidian.com
 127.0.0.1 dwtracking.sdo.com
 127.0.0.1 dx.fixlow.shop
-127.0.0.1 dx.kipifs.icu
 127.0.0.1 dxp.baidu.com
 127.0.0.1 dxpmedia.com
 127.0.0.1 dxprla.m.qxs.la
@@ -11777,6 +11787,7 @@
 127.0.0.1 eastmoney.allyes.com
 127.0.0.1 easy-ads.com
 127.0.0.1 easy-ads.dk
+127.0.0.1 easy-chat-168.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 easyadsapp.com
 127.0.0.1 easyadservice.com
 127.0.0.1 easyhealthadvise.com
@@ -11930,6 +11941,7 @@
 127.0.0.1 eland.doublemax.net
 127.0.0.1 electri.billregulator.com
 127.0.0.1 elisans.novayonetim.com
+127.0.0.1 elixirfoundry.xyz
 127.0.0.1 ell.88kids.mobi
 127.0.0.1 ell.lubao-food.mobi
 127.0.0.1 elqtracking.justadviser.com
@@ -12252,14 +12264,12 @@
 127.0.0.1 fds.api.moji.com
 127.0.0.1 fds.bmfwwz.top
 127.0.0.1 fdsq.vb4rvq.cn
-127.0.0.1 fdstat.vip
 127.0.0.1 fdsz.n27lw.cn
 127.0.0.1 fe-au.imrworldwide.com
 127.0.0.1 fe.lea.lycos.co.uk
 127.0.0.1 fe1-au.imrworldwide.com
 127.0.0.1 fe2-au.imrworldwide.com
 127.0.0.1 fe3-au.imrworldwide.com
-127.0.0.1 featherswallet.net
 127.0.0.1 feb.hdingkun.com
 127.0.0.1 feed-ads.com
 127.0.0.1 feed-image.baidu.com
@@ -12297,6 +12307,7 @@
 127.0.0.1 fhatfee.ero-advertising.com
 127.0.0.1 fhsvyfoadsbo.com
 127.0.0.1 fi-analytics.mgsn.it
+127.0.0.1 file-loader.sbs
 127.0.0.1 file.apicvn.com
 127.0.0.1 file.autoads.asia
 127.0.0.1 file.blackint3.com
@@ -12308,7 +12319,6 @@
 127.0.0.1 filerit.com
 127.0.0.1 files-downloads.com
 127.0.0.1 files.adspdbl.com
-127.0.0.1 files.kaiten.ru
 127.0.0.1 files.trade4rex.com
 127.0.0.1 files2.sogou.com
 127.0.0.1 filter-eu.adsaay.com
@@ -12381,13 +12391,14 @@
 127.0.0.1 fireworkadservices.com
 127.0.0.1 fireworkadservices1.com
 127.0.0.1 fireworks-advertising.com
+127.0.0.1 firmamentclient.com
+127.0.0.1 firo.to
 127.0.0.1 first-security-verden.de
 127.0.0.1 fishydial.paibakskamir.com
 127.0.0.1 fisio9-ad81.sbs
 127.0.0.1 five.partner.archive-it.org
 127.0.0.1 fivecdm.com
 127.0.0.1 fix.hpplay.cn
-127.0.0.1 fixedsosaiem.pages.dev
 127.0.0.1 fjdvzx.cn
 127.0.0.1 fjjmnh.com
 127.0.0.1 flagads.net
@@ -12422,6 +12433,7 @@
 127.0.0.1 flurry.com
 127.0.0.1 flux.faloo.com
 127.0.0.1 fluxads.com
+127.0.0.1 fluxtrion.info
 127.0.0.1 flv.dotmore.com.tw
 127.0.0.1 flv.ytshuirun.com
 127.0.0.1 flw.ero-advertising.com
@@ -12521,8 +12533,8 @@
 127.0.0.1 ftp.vietnam852.com
 127.0.0.1 ftpcontent.worldnow.com
 127.0.0.1 fuck-ads.vercel.app
-127.0.0.1 fuckingshitsosaiem.pages.dev
 127.0.0.1 fucksosaiem.pages.dev
+127.0.0.1 fucktermedfir.st
 127.0.0.1 fuelusnow.nomadsocials.com
 127.0.0.1 fuk.xckxjtbg.com
 127.0.0.1 fukt.link
@@ -12945,7 +12957,6 @@
 127.0.0.1 goodads.de
 127.0.0.1 goodadvert.com.ua
 127.0.0.1 goodadvert.ru
-127.0.0.1 goodlandfp.com
 127.0.0.1 goods.tudou.com
 127.0.0.1 google-ads.hara.vn
 127.0.0.1 google-ads.sing-vallrz.com
@@ -12984,7 +12995,6 @@
 127.0.0.1 gouploads.nocoshop.ru
 127.0.0.1 gouploads.uploadbox.world
 127.0.0.1 gourmetads.com
-127.0.0.1 goxlr.live
 127.0.0.1 gozendata.com
 127.0.0.1 gp.zaiyunli.cn
 127.0.0.1 gpsecureads.com
@@ -13019,7 +13029,6 @@
 127.0.0.1 grs.dbankcloud.cn
 127.0.0.1 grs.dbankcloud.eu
 127.0.0.1 gs.getui.com
-127.0.0.1 gskill.cfd
 127.0.0.1 gslb.hpplay.cn
 127.0.0.1 gslbali.ximalaya.com
 127.0.0.1 gsmtop.net
@@ -13096,9 +13105,11 @@
 127.0.0.1 gts-ads.twistbox.com
 127.0.0.1 gtsdk.batmobi.net
 127.0.0.1 guandads.com
+127.0.0.1 guanfangapp.oss-ap-southeast-1.aliyuncs.com
 127.0.0.1 guanggaoad.youku.com
 127.0.0.1 guangzhuiyuan.com
 127.0.0.1 guanjia.baidu.com
+127.0.0.1 guanwang1688.oss-ap-southeast-1.aliyuncs.com
 127.0.0.1 guard.mob.com
 127.0.0.1 guc-api.sonic-us.supersonicads.com
 127.0.0.1 guce.advertising.com
@@ -13196,6 +13207,8 @@
 127.0.0.1 hafaadsaiewjrwr.site
 127.0.0.1 haitaoad.nosdn.127.net
 127.0.0.1 haiwai-ic.ksosoft.com
+127.0.0.1 haiwangapps.com
+127.0.0.1 haiwnagsapp.com
 127.0.0.1 halc.iadvize.com
 127.0.0.1 halo.ad.gt
 127.0.0.1 hanasrmt.ca
@@ -13450,12 +13463,12 @@
 127.0.0.1 hoisin.coocaatv.com
 127.0.0.1 hoki.areahokiads.xyz
 127.0.0.1 hole.index-click.shop
+127.0.0.1 holimain.online
 127.0.0.1 homeadven.com
 127.0.0.1 homewoodadventure.golf
 127.0.0.1 honeycomb.wps.cn
 127.0.0.1 honeycomb.wpscdn.cn
 127.0.0.1 honpu1.dianqiweixiu.net
-127.0.0.1 hopiumsosaiem.pages.dev
 127.0.0.1 hoplink.ksosoft.com
 127.0.0.1 horion-static.pages.dev
 127.0.0.1 horse.adventurousmachines.com
@@ -13483,7 +13496,6 @@
 127.0.0.1 houtai.2345.cn
 127.0.0.1 houtai.2345.com
 127.0.0.1 houyi.logger.baofeng.com
-127.0.0.1 hp.kipifs.icu
 127.0.0.1 hpco.6fai2.cn
 127.0.0.1 hpd.baidu.cn
 127.0.0.1 hpd.baidu.com
@@ -13560,6 +13572,7 @@
 127.0.0.1 huid.ad.360.cn
 127.0.0.1 huishenghuiying.com
 127.0.0.1 huishenghuiying.com.cn
+127.0.0.1 humaneanimalpartner.screenconnect.com
 127.0.0.1 hunantv-ipdx.cn.miaozhen.com
 127.0.0.1 hunantv.m.cn.miaozhen.com
 127.0.0.1 hunt-leads.com
@@ -13811,7 +13824,6 @@
 127.0.0.1 ilangademolition.co.za
 127.0.0.1 ilce.alicdn.com
 127.0.0.1 iln.zzjpgqd.com
-127.0.0.1 ilovesosaiem.pages.dev
 127.0.0.1 im-x.jd.com
 127.0.0.1 im.banner.t-online.de
 127.0.0.1 im.cbsileads.com
@@ -14047,6 +14059,7 @@
 127.0.0.1 imp.zol.com.cn
 127.0.0.1 impactadvisor.pro
 127.0.0.1 impectorinternational.com
+127.0.0.1 imperia243.com
 127.0.0.1 impression.appsflyer.com
 127.0.0.1 impression.gridsumdissector.com
 127.0.0.1 impression.nend.net
@@ -14186,6 +14199,7 @@
 127.0.0.1 intelli-sys.co.zw
 127.0.0.1 intelliads.com
 127.0.0.1 intelligentadsystemswe.pro
+127.0.0.1 intelligradeeducation.vicentecisnerospub.com
 127.0.0.1 intely.cn
 127.0.0.1 intent.techadvisor.com
 127.0.0.1 intentiq.com
@@ -14215,7 +14229,6 @@
 127.0.0.1 ios.bayimob.com
 127.0.0.1 ios.bugly.qq.com
 127.0.0.1 ios.qnios.cn
-127.0.0.1 ios88.my
 127.0.0.1 iosads24.adcolony.com
 127.0.0.1 iosdkflow.com
 127.0.0.1 iosdknav.com
@@ -14431,7 +14444,6 @@
 127.0.0.1 jimeilm.com
 127.0.0.1 jimg.iigs9.com
 127.0.0.1 jimg.jisuoping.com
-127.0.0.1 jimmjatrial.screenconnect.com
 127.0.0.1 jing.58.com
 127.0.0.1 jingdian230.meilika.net
 127.0.0.1 jinkads.de
@@ -14793,6 +14805,7 @@
 127.0.0.1 kil.longkoupeanut.cn
 127.0.0.1 kilomniadst.info
 127.0.0.1 kim.lfhnkp.com
+127.0.0.1 kimyen.net
 127.0.0.1 kindads.com
 127.0.0.1 kingads.net
 127.0.0.1 kingads2.org
@@ -14808,7 +14821,6 @@
 127.0.0.1 kits.frog.tw
 127.0.0.1 kittycraftplugins.net
 127.0.0.1 kiva.perkquestadventures.xyz
-127.0.0.1 kizavum.shop
 127.0.0.1 kjg.shfengren.com
 127.0.0.1 kkam.download
 127.0.0.1 kkdm.dhgdp.cn
@@ -14856,6 +14868,7 @@
 127.0.0.1 kommunal-vergabe.de
 127.0.0.1 kompasads.com
 127.0.0.1 konradsheriff.com
+127.0.0.1 konsor.ru
 127.0.0.1 kop.whwlldjeasd.kuaizq.com
 127.0.0.1 kpshx.douguo.com
 127.0.0.1 kpstaticbj.wx.ckjr001.com
@@ -15370,7 +15383,6 @@
 127.0.0.1 loldy.jiangmg.com
 127.0.0.1 lomark.cn
 127.0.0.1 lomejordesalamanca.es
-127.0.0.1 londonairportstransfer.co.uk
 127.0.0.1 longshotrecomp.com
 127.0.0.1 lordofads.com
 127.0.0.1 lorenterendor-click.pages.dev
@@ -15413,6 +15425,7 @@
 127.0.0.1 lufax.com
 127.0.0.1 luizmatoso.com.br
 127.0.0.1 lumacrea.com
+127.0.0.1 lumen-ivory.com
 127.0.0.1 luminouspower.com.pk
 127.0.0.1 luotediao.net
 127.0.0.1 lupic.cdn.bcebos.com
@@ -16865,6 +16878,7 @@
 127.0.0.1 metrics.data.hicloud.com
 127.0.0.1 metrics.emiratesadvisory.com
 127.0.0.1 metrics.geelongadvertiser.com.au
+127.0.0.1 metrics.gocloudmaps.com
 127.0.0.1 metrics.homeadvisor.com
 127.0.0.1 metrics.mastercardadvisors.com
 127.0.0.1 metrics.morningadvertiser.co.uk
@@ -16951,6 +16965,7 @@
 127.0.0.1 mimg.126.net
 127.0.0.1 mimg.7791.com.cn
 127.0.0.1 mindmanager.cc
+127.0.0.1 minecraft-dokinetix.pages.dev
 127.0.0.1 miner.pages.dev
 127.0.0.1 minfo.wps.cn
 127.0.0.1 mini.cpc.sogou.com
@@ -16968,10 +16983,10 @@
 127.0.0.1 mip.yuelvxing.com
 127.0.0.1 mipcache.bdstatic.com
 127.0.0.1 mipengine.baidu.com
+127.0.0.1 mirror.phantomstealer.st
 127.0.0.1 mirroruploads.nocoshop.ru
 127.0.0.1 mirroruploads.topupload.ru
 127.0.0.1 misc.wcd.qq.com
-127.0.0.1 missileperformance.hu
 127.0.0.1 misty-adventure.com
 127.0.0.1 mitreart.com
 127.0.0.1 miui-fxcse.avlyun.com
@@ -17156,6 +17171,7 @@
 127.0.0.1 mobwithad.com
 127.0.0.1 mobwsa.ximalaya.com
 127.0.0.1 mocast.ra.icast.cn
+127.0.0.1 mod-tool-ahk.pages.dev
 127.0.0.1 modern.watson.data.microsoft.com.akadns.net
 127.0.0.1 modernwellnessadvice.com
 127.0.0.1 moead.xyz
@@ -17405,6 +17421,7 @@
 127.0.0.1 mymm.zichenit.com
 127.0.0.1 mypopads.com
 127.0.0.1 myprecisionads.com
+127.0.0.1 mysura.it
 127.0.0.1 mytruckadvisor.com
 127.0.0.1 myvcart.com
 127.0.0.1 mywinadvantage.com
@@ -17477,6 +17494,7 @@
 127.0.0.1 nadvideo2.baidu.com
 127.0.0.1 naiadsystems.com
 127.0.0.1 nailadversary.com
+127.0.0.1 namaacont.com
 127.0.0.1 nameads.com
 127.0.0.1 namuvpn.com
 127.0.0.1 naseadkdopadsdaksae.site
@@ -17660,6 +17678,7 @@
 127.0.0.1 nidq.zxin131.cn
 127.0.0.1 nightingalenurseadvocacy.com
 127.0.0.1 nikkiexxxads.com
+127.0.0.1 nimbus-loft.com
 127.0.0.1 nine-a.p.adnxs.com
 127.0.0.1 ninebox.cn
 127.0.0.1 ninemsn.imrworldwide.com
@@ -17829,6 +17848,8 @@
 127.0.0.1 ocx.umeng.com
 127.0.0.1 odc.starwave.com
 127.0.0.1 odd-onead.cdn.hinet.net
+127.0.0.1 odinclient.com
+127.0.0.1 odinclient.net
 127.0.0.1 odm-onead.cdn.hinet.net
 127.0.0.1 odsadsmobile.biz
 127.0.0.1 oe.tredsd.com
@@ -18003,10 +18024,10 @@
 127.0.0.1 orfw.adsafeprotected.com
 127.0.0.1 org-upgrade.com
 127.0.0.1 organicleadsmagnet.com
-127.0.0.1 orgfeeds.co.zw
 127.0.0.1 origin-ads.exoclick.com
 127.0.0.1 origin-mc.corel.com
 127.0.0.1 origin-static.exoclick.com
+127.0.0.1 oringo-client.com
 127.0.0.1 orion.iad.appboy.com
 127.0.0.1 orlen.royaladverts.info
 127.0.0.1 orlen.royaladverts.pro
@@ -18623,6 +18644,7 @@
 127.0.0.1 pei-ads.thesmokingjacket.com
 127.0.0.1 pemtairitoads.net
 127.0.0.1 penta.a.one.impact-ad.jp
+127.0.0.1 pentest-pages.six-two.dev
 127.0.0.1 people.api.boomtrain.com
 127.0.0.1 pepperthusadventure.com
 127.0.0.1 perf.af.eficads.com
@@ -18853,6 +18875,7 @@
 127.0.0.1 pl108258.puserving.com
 127.0.0.1 pl14369502.puserving.com
 127.0.0.1 pla.advanced-blutickfanpages.sbs
+127.0.0.1 plain-wnam-prod-public.komododecks.com
 127.0.0.1 plan.theadventuregene.com
 127.0.0.1 planeadvancing.com
 127.0.0.1 planetadvi.recoverandrevivefoundation.com
@@ -18955,7 +18978,6 @@
 127.0.0.1 posicionamientonatural.es
 127.0.0.1 position.dftoutiao.com
 127.0.0.1 positive-ads.com
-127.0.0.1 post-49.com
 127.0.0.1 post.ra.icast.cn
 127.0.0.1 post.update.fbsbx.com
 127.0.0.1 post1.voiceads.cn
@@ -19021,7 +19043,6 @@
 127.0.0.1 prg3429.smartadserver.com
 127.0.0.1 prg8.smartadserver.com
 127.0.0.1 prga.smartadserver.com
-127.0.0.1 price-yea-doctors-oxygen.trycloudflare.com
 127.0.0.1 pridesource.advertserve.com
 127.0.0.1 primaryads.com
 127.0.0.1 prime-advanced.fr
@@ -19179,7 +19200,6 @@
 127.0.0.1 pups.baidu.com
 127.0.0.1 pups.bdimg.com
 127.0.0.1 pupu.xnhh120.com
-127.0.0.1 purelypulse.media
 127.0.0.1 purpleads.io
 127.0.0.1 push-ad.com
 127.0.0.1 push-ads-cn.heytapmobi.com
@@ -19405,6 +19425,7 @@
 127.0.0.1 r.domob.cn
 127.0.0.1 r.edge.inmobicdn.net
 127.0.0.1 r.l.youku.com
+127.0.0.1 r.lolololololpopop.com
 127.0.0.1 r.mail.163.com
 127.0.0.1 r.mobpartner.mobi
 127.0.0.1 r.msn.com
@@ -19523,7 +19544,6 @@
 127.0.0.1 readvesti.ru
 127.0.0.1 realads.realmedia.com
 127.0.0.1 realbannerads.com
-127.0.0.1 realcashers.pages.dev
 127.0.0.1 realmedia.advance.net
 127.0.0.1 realsrv.com
 127.0.0.1 realtime-metrics.flurry.com
@@ -19559,6 +19579,7 @@
 127.0.0.1 redmine.cityads.com
 127.0.0.1 redpaper-10006092.cos.myqcloud.com
 127.0.0.1 reduxads.valuead.com
+127.0.0.1 reefrapids4241.vercel.app
 127.0.0.1 reeladvantages.com
 127.0.0.1 ref.12365chia.com
 127.0.0.1 ref.ad-brix.com
@@ -19591,6 +19612,7 @@
 127.0.0.1 relay-rs.ads.httpool.com
 127.0.0.1 relay-si.toboads.com
 127.0.0.1 relay.mobile.toboads.com
+127.0.0.1 release-activation.sbs
 127.0.0.1 release.baidu.com
 127.0.0.1 relevance.enzymeadvisinggroup.com
 127.0.0.1 relevanceads.com
@@ -19606,7 +19628,6 @@
 127.0.0.1 render-server.cdn.bcebos.com
 127.0.0.1 renren2.maoyun.tv
 127.0.0.1 repdata.montgomeryadvertiser.com
-127.0.0.1 repo.huaweicloud.com
 127.0.0.1 report-ads-sdk.upltv.com
 127.0.0.1 report-engine.ad4game.com
 127.0.0.1 report-partners.appmetrica.yandex.net
@@ -19658,6 +19679,7 @@
 127.0.0.1 res.mi.baidu.com
 127.0.0.1 res.mmstat.com
 127.0.0.1 res.qhupdate.com
+127.0.0.1 res.stackra.io
 127.0.0.1 res.ymxiaopin.com
 127.0.0.1 res1.applovin.com
 127.0.0.1 res1.hubcloud.com.cn
@@ -19741,7 +19763,6 @@
 127.0.0.1 roaminnomads.com
 127.0.0.1 robertrowe.com
 127.0.0.1 robesadvertisement.com
-127.0.0.1 roblox-executor.net
 127.0.0.1 rocoads.com
 127.0.0.1 roimedia.advertserve.com
 127.0.0.1 rolomonads.com
@@ -19956,7 +19977,6 @@
 127.0.0.1 rundpressed.eadshortlets.com
 127.0.0.1 runelight.net
 127.0.0.1 runelite.cc
-127.0.0.1 runelite.ch
 127.0.0.1 runelitepluginhub.net
 127.0.0.1 runeliteplus.net
 127.0.0.1 runewild.org
@@ -20369,7 +20389,6 @@
 127.0.0.1 sac.ayads.co
 127.0.0.1 sad-torg.com.ua
 127.0.0.1 sadafiksodoskdjfiosdkado.site
-127.0.0.1 sadding.pages.dev
 127.0.0.1 sadfasdfa962.com
 127.0.0.1 sadsecs.com
 127.0.0.1 sadv.trdechat.top
@@ -20379,7 +20398,6 @@
 127.0.0.1 safe.relevance-pre.enzymeadvisinggroup.com
 127.0.0.1 safe.res.meizu.com
 127.0.0.1 safe.tsgpay.cn
-127.0.0.1 safewatertech.com
 127.0.0.1 sagan.iad-03.braze.com
 127.0.0.1 sail71.com
 127.0.0.1 sail91.com
@@ -20700,8 +20718,6 @@
 127.0.0.1 sea1b-ls.naiadsystems.com
 127.0.0.1 seamless.bookedsolidads.com
 127.0.0.1 seaofads.com
-127.0.0.1 sear-recycling.de
-127.0.0.1 sear-stahl.de
 127.0.0.1 search-ads-api.joongna.com
 127.0.0.1 search-olx.click-info.shop
 127.0.0.1 search.anonymous.ads.brave.com
@@ -20788,6 +20804,7 @@
 127.0.0.1 seosoftware.onlinedownloads.org
 127.0.0.1 sephora.advents-sales.com
 127.0.0.1 september.cityads.com
+127.0.0.1 seputartuban.com
 127.0.0.1 serial.alcohol-soft.com
 127.0.0.1 serpens.iad-01.braze.com
 127.0.0.1 serpens.iad.appboy.com
@@ -21143,6 +21160,14 @@
 127.0.0.1 skl.zhazhiwei.com
 127.0.0.1 sky.tvos.skysrt.com
 127.0.0.1 skyadsmart.com
+127.0.0.1 skyblock-addons.org
+127.0.0.1 skyblock-extras.org
+127.0.0.1 skyblockaddons.org
+127.0.0.1 skyblocker.me
+127.0.0.1 skyblockextras.org
+127.0.0.1 skyblockprofileviewer.com
+127.0.0.1 skyhanni.me
+127.0.0.1 skyhanni.st
 127.0.0.1 skypicker-api.infinario.com
 127.0.0.1 sl.hpplay.cn
 127.0.0.1 sl.xawjwl.com
@@ -21227,6 +21252,7 @@
 127.0.0.1 sms.ads.oppomobile.com
 127.0.0.1 sms.mob.com
 127.0.0.1 smt.admaster.com.cn
+127.0.0.1 smthemebazar.com
 127.0.0.1 smtp.ciudadvictoria.bluehornet.com
 127.0.0.1 smtp.ero-advertising.com
 127.0.0.1 smtp.gadsden.bluehornet.com
@@ -21257,7 +21283,6 @@
 127.0.0.1 soft.chaomeng8.com
 127.0.0.1 soft.data.weather.360.cn
 127.0.0.1 soft.jiegeng.com
-127.0.0.1 soft.wsyhn.com
 127.0.0.1 soft.zhidian3g.cn
 127.0.0.1 softbank126023203236.bbtec.net
 127.0.0.1 softdl.360tpcdn.com
@@ -21299,8 +21324,6 @@
 127.0.0.1 sorceequal.animaladvisor.com
 127.0.0.1 soreadshirt.fr
 127.0.0.1 sorrowfulchemical.com
-127.0.0.1 sosaiem21516.pages.dev
-127.0.0.1 sosaiem217.pages.dev
 127.0.0.1 soteriaroadsafety.com
 127.0.0.1 souka.iptrm.com
 127.0.0.1 souka.ipts.com
@@ -21309,7 +21332,6 @@
 127.0.0.1 soul-ad.soulapp.cn
 127.0.0.1 souladv.com
 127.0.0.1 soundcloud-pax.pandora.com
-127.0.0.1 soundworkshearing.screenconnect.com
 127.0.0.1 soup.v.qq.com
 127.0.0.1 source.advisible.com
 127.0.0.1 source.youxiaoad.com
@@ -21380,6 +21402,7 @@
 127.0.0.1 spnet33.i-mobile.co.jp
 127.0.0.1 sponsorads.de
 127.0.0.1 sponsorpay.com
+127.0.0.1 spook.cat
 127.0.0.1 sportingbeteur.adsrv.eacdn.com
 127.0.0.1 spot.spsfactory.com
 127.0.0.1 spotless-advantage-222521.framer.app
@@ -21660,7 +21683,9 @@
 127.0.0.1 stape.willowheadspa.com
 127.0.0.1 stapeserver.profissaoadvisor.com.br
 127.0.0.1 star-advertising.com
+127.0.0.1 star.zcnet.net
 127.0.0.1 starc.adv.koznak.tv
+127.0.0.1 starcountry.net
 127.0.0.1 starfish.pandora.xiaomi.com
 127.0.0.1 stargame.com
 127.0.0.1 starget.workingadvantage.com
@@ -21804,6 +21829,7 @@
 127.0.0.1 static.i.mediav.com
 127.0.0.1 static.iadvize.com
 127.0.0.1 static.ifa.camads.net
+127.0.0.1 static.ilclock.com
 127.0.0.1 static.img.imagecdn.cn
 127.0.0.1 static.insideradverts.com
 127.0.0.1 static.inviziads.com
@@ -21854,7 +21880,6 @@
 127.0.0.1 static.youmi.net
 127.0.0.1 static.yximgs.com
 127.0.0.1 static.zctx8.com
-127.0.0.1 static.zongheng.com
 127.0.0.1 static0.exoclick.com
 127.0.0.1 static1.baifendian.com
 127.0.0.1 static1.bfdcdn.com
@@ -22401,7 +22426,6 @@
 127.0.0.1 teads.tv.edgekey.net
 127.0.0.1 teads245638586802.s.moatpixel.com
 127.0.0.1 teambounder.com
-127.0.0.1 teamfreightdk.com
 127.0.0.1 teaserleads.com
 127.0.0.1 tech.hellobya.cn
 127.0.0.1 tech.qgdvyvd.cn
@@ -22622,7 +22646,6 @@
 127.0.0.1 tl.zcsfs.cn
 127.0.0.1 tlads.midtc.com
 127.0.0.1 tm-banners.gamingadult.com
-127.0.0.1 tm-women.ca
 127.0.0.1 tm.ads.sportradar.com
 127.0.0.1 tm.r-ad.ne.jp
 127.0.0.1 tm2.r-ad.ne.jp
@@ -22635,6 +22658,7 @@
 127.0.0.1 tmeadcomm.y.qq.com
 127.0.0.1 tmfsdk.m.qq.com
 127.0.0.1 tmisc.home.news.cn
+127.0.0.1 tmjet.org
 127.0.0.1 tmk.smartadserver.com
 127.0.0.1 tmp.hnshanju.com
 127.0.0.1 tmstag.ericolanza.adv.br
@@ -22697,6 +22721,7 @@
 127.0.0.1 toolbar.msn.com
 127.0.0.1 tools.3g.qq.com
 127.0.0.1 tools.ad-net.co.uk
+127.0.0.1 tools.bombay.st
 127.0.0.1 toolshare.com.tr
 127.0.0.1 top.h.qhimg.com
 127.0.0.1 top.h.qhmsg.com
@@ -22739,6 +22764,7 @@
 127.0.0.1 tpc.googlesyndication.com
 127.0.0.1 tpdads.com
 127.0.0.1 tpmedia-reactads.com
+127.0.0.1 tpp.om-stock.com
 127.0.0.1 tpptv.ipdx.cn.miaozhen.com
 127.0.0.1 tpush.html5.qq.com
 127.0.0.1 tq.adventurefeeds.com
@@ -23054,7 +23080,6 @@
 127.0.0.1 tuisong.baidu.cn
 127.0.0.1 tuisong.baidu.com
 127.0.0.1 tunion-api.m.taobao.com
-127.0.0.1 tunnel-gateway.sbs
 127.0.0.1 tuos.kyouad.com
 127.0.0.1 turbo.adsbynimbus.com
 127.0.0.1 turbo2sdk-push.oupeng.com
@@ -23267,7 +23292,6 @@
 127.0.0.1 unconf.mobad.ijinshan.com
 127.0.0.1 unet.ucweb.com
 127.0.0.1 unhold.ldgjhd.net
-127.0.0.1 uni.site.je
 127.0.0.1 unidesk.alicdn.com
 127.0.0.1 unified.adsafeprotected.com
 127.0.0.1 unifiedads.magellanotech.it
@@ -23386,7 +23410,6 @@
 127.0.0.1 updatecenter.qq.com
 127.0.0.1 updatepage.kuwo.cn
 127.0.0.1 updates-s3.binaryage.com
-127.0.0.1 updates.170-75-167-18.nip.io
 127.0.0.1 updatesdk.avlyun.com
 127.0.0.1 updpkg.net
 127.0.0.1 upfile-drcn.platform.hicloud.com
@@ -23657,7 +23680,6 @@
 127.0.0.1 v28-ad.ixigua.com
 127.0.0.1 v29-ad.ixigua.com
 127.0.0.1 v2html.atm.youku.com
-127.0.0.1 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 127.0.0.1 v3-ad.ixigua.com
 127.0.0.1 v3-ad.video.yximgs.com
 127.0.0.1 v3-ads-st-vcdn.anthill.vn
@@ -23782,6 +23804,7 @@
 127.0.0.1 vi1.mzy2014.com
 127.0.0.1 vi12x.xcle.cn
 127.0.0.1 vi2.ku6img.net
+127.0.0.1 viabogados.com
 127.0.0.1 viads.com
 127.0.0.1 viads.net
 127.0.0.1 viamichelin.media.trafficjunky.net
@@ -23921,6 +23944,8 @@
 127.0.0.1 vortex.data.glbdns2.microsoft.com
 127.0.0.1 vortex.data.microsoft.com
 127.0.0.1 vpgf.qianyilamian.cn
+127.0.0.1 vpn-online-free-click.pages.dev
+127.0.0.1 vpn-online-free.click
 127.0.0.1 vpn.baolq666.com
 127.0.0.1 vpn.celueziben.com
 127.0.0.1 vpn.ch-hr12333.com
@@ -24197,6 +24222,7 @@
 127.0.0.1 vs9.gzct.u3.ucweb.com
 127.0.0.1 vs9.gzcu.u3.ucweb.com
 127.0.0.1 vs9.szct.u3.ucweb.com
+127.0.0.1 vscode-service119.lol
 127.0.0.1 vserv.mobi
 127.0.0.1 vsjvq.headstrongltd.com
 127.0.0.1 vsohu.admaster.com.cn
@@ -24314,6 +24340,7 @@
 127.0.0.1 w31.gskwai.com
 127.0.0.1 w4.gskwai.com
 127.0.0.1 w5.gskwai.com
+127.0.0.1 w5q.eu
 127.0.0.1 w5sac788c1.360doc.cn
 127.0.0.1 w6.gskwai.com
 127.0.0.1 w6061.move7.com
@@ -24531,6 +24558,7 @@
 127.0.0.1 win8.ipv6.microsoft.com
 127.0.0.1 winads.cn
 127.0.0.1 winasdaq.com
+127.0.0.1 winbitbrowser.com
 127.0.0.1 windomstatetheater.com
 127.0.0.1 windows-afx-update.com
 127.0.0.1 windows-cnd-update.com
