@@ -38,7 +38,6 @@
 @@||adnet.qq.com^$~third-party
 @@||adrinolinks.in^$stealth
 @@||ads.95516.com^
-@@||ads.alafish.cn^
 @@||ads.alafish.cn^$~3p
 @@||ads.alafish.cn^$~third-party
 @@||ads.atmosphere.copernicus.eu^
@@ -417,6 +416,7 @@
 @@||registrierung.web.de^$stealth
 @@||reports.adguard.com^
 @@||rmfon.pl^$stealth
+@@||rollingstone.com^$elemhide,genericblock
 @@||router.asus.com^$document
 @@||routerlogin.com^$document
 @@||routerlogin.net^$document
@@ -508,6 +508,7 @@
 @@||uop.quark.cn^$important
 @@||urbeez.com^$script
 @@||urldefense.com^$removeparam
+@@||variety.com^$elemhide,genericblock
 @@||vd.l.qq.com^
 @@||vider.info^$stealth
 @@||vitacost.122.2o7.net^
